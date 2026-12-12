@@ -4,22 +4,29 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- Struk putih -->
     <path
-        android:fillColor="#FAF9F6"
-        android:pathData="M34,28 H74 A6,6 0 0,1 80,34 V77 L73.5,72 L67,77 L60.5,72 L54,77 L47.5,72 L41,77 L34.5,72 L28,77 V34 A6,6 0 0,1 34,28 Z" />
-    <path
-        android:fillColor="#E85D22"
-        android:pathData="M41,37.5 A3.5,3.5 0 1,0 41,44.5 A3.5,3.5 0 1,0 41,37.5 Z" />
-    <path
-        android:fillColor="#E85D22"
-        android:pathData="M38,51 A3,3 0 0,1 44,51 V60 A3,3 0 0,1 38,60 Z" />
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,22 H74 A6,6 0 0,1 80,28 V86 L74,79 L68,86 L62,79 L56,86 L50,79 L44,86 L38,79 L32,86 L28,82 V30 A8,8 0 0,1 36,22 Z" />
+    <!-- Huruf i -->
     <path
         android:fillColor="#E85D22"
-        android:pathData="M51,38.5 H68.5 A2.5,2.5 0 0,1 68.5,43.5 H51 A2.5,2.5 0 0,1 51,38.5 Z" />
+        android:pathData="M49.5,34 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z" />
     <path
         android:fillColor="#E85D22"
-        android:pathData="M51,48.5 H63.5 A2.5,2.5 0 0,1 63.5,53.5 H51 A2.5,2.5 0 0,1 51,48.5 Z" />
+        android:pathData="M50,43 h8 v15 h-8 z" />
+    <!-- Garis struk -->
     <path
         android:fillColor="#E85D22"
-        android:pathData="M51,58.5 H68.5 A2.5,2.5 0 0,1 68.5,63.5 H51 A2.5,2.5 0 0,1 51,58.5 Z" />
+        android:pathData="M42,64 a2,2 0 0,1 2,-2 h20 a2,2 0 0,1 0,4 h-20 a2,2 0 0,1 -2,-2 Z" />
+    <path
+        android:fillColor="#E85D22"
+        android:pathData="M42,71 a2,2 0 0,1 2,-2 h20 a2,2 0 0,1 0,4 h-20 a2,2 0 0,1 -2,-2 Z" />
+    <!-- Koin emas -->
+    <path
+        android:fillColor="#F3B700"
+        android:pathData="M71,25 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 Z" />
+    <path
+        android:fillColor="#FFD34D"
+        android:pathData="M73.5,25 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0 Z" />
 </vector>
