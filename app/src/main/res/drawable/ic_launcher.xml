@@ -5,39 +5,51 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
     <path
-        android:fillColor="#E85D22"
+        android:fillColor="#064E3B"
         android:pathData="M0,0h108v108h-108z" />
     <path
-        android:fillColor="#D44E16"
-        android:fillAlpha="0.55"
-        android:pathData="M0,84 C18,76 36,76 54,84 C72,92 90,92 108,84 L108,108 L0,108 Z" />
-    <path
-        android:fillColor="#B93F0E"
-        android:fillAlpha="0.45"
-        android:pathData="M0,96 C18,88 36,88 54,96 C72,104 90,104 108,96 L108,108 L0,108 Z" />
-    <!-- Struk putih -->
+        android:fillColor="#053F30"
+        android:fillAlpha="0.65"
+        android:pathData="M0,88 C24,80 48,80 72,88 C86,92 98,92 108,88 L108,108 L0,108 Z" />
+    <!-- Batang huruf K -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M36,22 H74 A6,6 0 0,1 80,28 V86 L74,79 L68,86 L62,79 L56,86 L50,79 L44,86 L38,79 L32,86 L28,82 V30 A8,8 0 0,1 36,22 Z" />
-    <!-- Huruf i -->
+        android:pathData="M28,24 h12 v60 h-12 z" />
+    <!-- Lengan atas K emas -->
     <path
-        android:fillColor="#E85D22"
-        android:pathData="M49.5,34 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z" />
+        android:fillColor="#D9A441"
+        android:pathData="M40,54 L68,24 L83,24 L52,54 Z" />
+    <!-- Kaki bawah K emas -->
     <path
-        android:fillColor="#E85D22"
-        android:pathData="M50,43 h8 v15 h-8 z" />
-    <!-- Garis struk -->
+        android:fillColor="#D9A441"
+        android:pathData="M46,52 L83,84 L67,84 L40,61 Z" />
+    <!-- Garis grafik naik -->
     <path
-        android:fillColor="#E85D22"
-        android:pathData="M42,64 a2,2 0 0,1 2,-2 h20 a2,2 0 0,1 0,4 h-20 a2,2 0 0,1 -2,-2 Z" />
+        android:strokeColor="#064E3B"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M25,85 L42,68 L52,74 L77,46" />
     <path
-        android:fillColor="#E85D22"
-        android:pathData="M42,71 a2,2 0 0,1 2,-2 h20 a2,2 0 0,1 0,4 h-20 a2,2 0 0,1 -2,-2 Z" />
-    <!-- Koin emas -->
+        android:strokeColor="#F0C75E"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M25,85 L42,68 L52,74 L77,46" />
     <path
-        android:fillColor="#F3B700"
-        android:pathData="M71,25 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 Z" />
+        android:fillColor="#F0C75E"
+        android:pathData="M21.5,85 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0 Z" />
     <path
-        android:fillColor="#FFD34D"
-        android:pathData="M73.5,25 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0 Z" />
+        android:fillColor="#F0C75E"
+        android:pathData="M38.5,68 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0 Z" />
+    <path
+        android:fillColor="#F0C75E"
+        android:pathData="M48.5,74 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0 Z" />
+    <!-- Koin emas tanpa tanda dolar -->
+    <path
+        android:fillColor="#D9A441"
+        android:pathData="M73,39 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0 Z" />
+    <path
+        android:fillColor="#F6D47C"
+        android:pathData="M75.5,39 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z" />
 </vector>
